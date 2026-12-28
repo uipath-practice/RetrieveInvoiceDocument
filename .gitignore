@@ -10,3 +10,4 @@ smoke/obj/
 dist/
 *.nupkg
 .DS_Store
+.local/
